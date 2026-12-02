@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chaos Daemons Tournament List Tracker — FattyMatty 40K</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="description" content="Every Chaos Daemons tournament list featured on FattyMatty 40K Demonic Mondays — players, events, records, detachments and points. Updated every Monday.">
+<meta name="description" content="Chaos Daemons tournament lists featured on FattyMatty 40K Demonic Mondays, plus World Championships of Warhammer lists with daily W-L records.">
 <style>
   body{background:#0d0d12;color:#e8e8ec;font-family:Arial,Helvetica,sans-serif;margin:0;padding:24px 16px 48px}
   .wrap{max-width:980px;margin:0 auto}
   h1{font-size:30px;margin:0 0 6px} h2{font-size:21px;margin:34px 0 10px;color:#c9a7ff}
   .sub{color:#a9a9b5;margin:0 0 18px}
   .snap{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
-  .card{background:#17171f;border:1px solid #2a2a38;border-radius:12px;padding:14px 18px;min-width:150px}
+  .card{background:#17171f;border:1px solid #2a2a38;border-radius:12px;padding:14px 18px;min-width:150px;box-sizing:border-box}
   .card b{font-size:24px;display:block;color:#fff}
   .card span{color:#a9a9b5;font-size:13px}
   table{width:100%;border-collapse:collapse;background:#14141b;border-radius:12px;overflow:hidden}
@@ -22,6 +22,36 @@
   .win{color:#8be28b;font-weight:bold}
   a{color:#c9a7ff}
   .foot{color:#8a8a96;font-size:13px;margin-top:28px}
+
+  .worlds-note{color:#a9a9b5;margin:0 0 16px;line-height:1.55}
+  .worlds-event{margin:0 0 8px}
+  .worlds-event h3{font-size:18px;margin:0 0 6px;color:#fff}
+  .worlds-meta{color:#a9a9b5;margin:0 0 8px;font-size:14px;line-height:1.5}
+  .records-updated{color:#c9a7ff;font-size:14px;margin:0 0 14px}
+  .badge{display:inline-block;font-size:11px;font-weight:bold;letter-spacing:.03em;padding:2px 8px;border-radius:999px;background:#3a2a12;color:#f0c36a;border:1px solid #8a6a2a;white-space:nowrap;vertical-align:middle;line-height:1.4}
+  .wcw-list{display:flex;flex-direction:column;gap:10px;margin:0 0 14px}
+  .wcw-row{background:#17171f;border:1px solid #2a2a38;border-radius:12px;padding:12px 14px;box-sizing:border-box}
+  .wcw-top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 0 6px}
+  .wcw-player{font-weight:bold;font-size:16px;color:#fff;margin-right:2px}
+  .wcw-det{color:#e8e8ec;font-size:14px;margin:0 0 4px;line-height:1.4;overflow-wrap:anywhere}
+  .list-name{color:#a9a9b5;font-size:13px;font-style:italic;margin:0 0 6px;overflow-wrap:anywhere}
+  .wcw-stats{display:flex;flex-wrap:wrap;gap:4px 14px;color:#a9a9b5;font-size:13px;margin:0 0 8px}
+  .wcw-stats .rec{color:#fff;font-weight:bold}
+  .wcw-row details{margin-top:2px}
+  .wcw-row summary{cursor:pointer;color:#c9a7ff;font-size:14px}
+  .wcw-row pre{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;background:#101016;border:1px solid #24242f;border-radius:8px;padding:10px 12px;font-size:12px;line-height:1.45;overflow-x:auto;margin:8px 0 0;color:#d4d4dc;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;max-height:420px;overflow-y:auto}
+  .wcw-links{font-size:13px;margin:0 0 0 10px}
+  .wcw-footnote{color:#8a8a96;font-size:13px;margin:0 0 12px;line-height:1.5}
+  .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 4px}
+  @media (max-width:420px){
+    body{padding:16px 10px 40px}
+    h1{font-size:24px}
+    h2{font-size:18px}
+    .card{min-width:0;flex:1 1 calc(50% - 12px);padding:12px 12px}
+    .wcw-player{font-size:15px}
+    .wcw-row{padding:12px}
+    th,td{padding:8px 8px;font-size:13px}
+  }
 </style>
 </head>
 <body>
@@ -42,7 +72,419 @@
   <p class="sub">Numbers as covered in <a href="https://youtu.be/clfYQ3Lm89Q">Ep. 8 — Shadow Legion Went 5-0 at a 54-Player GT</a>. Source: <a href="https://listhammer.info/factions/chaos-daemons">Listhammer</a> “This Weekend”, Nov 21–22, qualifying events only, pulled Nov 25. Shadow Legion + Warptide had 2 players at 55.56% over 9 games, too small a sample to call a trend.</p>
   <p class="sub">Previous snapshot (Oct 15–20 weekend): 42.1% win rate (24th of 28) · 209 games · 47 players · 1 event win · 6 X-1 · best pairing 52.6% Cavalcade + Shadow Legion · Daemonic Incursion 29% (worst big pairing) · Plague Legion + Cavalcade 63.6% (11 games, last 4 weeks). Previous window (Oct 8–13): 51.4% win rate. One weekend is a small sample — the tracker keeps the receipts either way.</p>
 
+  <h2>World Championships of Warhammer</h2>
+  <p class="worlds-note">These Chaos Daemons lists are included because they were submitted at the World Championships of Warhammer — not because they were featured in a Demonic Mondays episode. Each Worlds year has its own tag (<b>Worlds 2026</b> now; later years can be added alongside).</p>
+  <div id="worlds-root"></div>
+  <script>
+/* ============================================================
+   NIGHTLY RECORD UPDATES — edit only this WORLDS_RECORDS block.
+   Format: year -> { updated: "Mon D, YYYY", records: { listId: [wins, losses, draws] } }
+   After each day of play, change the numbers and the updated date.
+   To add a future Worlds year (e.g. 2027), add a year key here and a
+   matching event object in WORLDS_EVENTS below, with tag "Worlds 2027".
+   ============================================================ */
+const WORLDS_RECORDS = {
+  2026: {
+    updated: "Dec 2, 2026",
+    records: {
+      "4e93fb224fab70661a": [0, 0, 0], // Christopher Langton
+      "efa72ae80da8026eba": [0, 0, 0], // David T.
+      "e59ee6e435339898fb": [0, 0, 0], // Niklas Fritschen
+      "13d095139d434d1b79": [0, 0, 0], // Derrick Ramsey
+      "4ba5c0085b79a90442": [0, 0, 0], // Mike Pestilens
+      "46fd499585cded7098": [0, 0, 0], // Blair Macdonald
+      "0a26cfa3724fbe4490": [0, 0, 0], // David Coderch
+      "0e5b70644fd47701c0": [0, 0, 0], // Shane Watts
+      "b599094cdd7cc0556f": [0, 0, 0], // Lucas Wilson
+      "b43a6a532f6af40c00": [0, 0, 0], // Sam Hellman
+      "638cd90c5ecc1cdaaf": [0, 0, 0], // Kody Drake
+      "8d142338d3de614811": [0, 0, 0], // Jorge Urbina
+      "934220b70da4bcbb36": [0, 0, 0], // Lara Silva
+      "d5d7918eda0331bf95": [0, 0, 0], // Scott Nagao
+      "568773b468bb115b3d": [0, 0, 0], // Matej "Amon" Rek
+      "2c3c44672b82d45e99": [0, 0, 0], // Aleix Moya
+      "b35399eeab2b14fbf0": [0, 0, 0], // Panos Papadopoulos
+      "9fb15b08ceff40e61b": [0, 0, 0], // Eric Leung
+      "6c9c334d87ed0d6b8b": [0, 0, 0], // Bojan Donevski
+    }
+  }
+};
+
+const WORLDS_EVENTS = [
+  {
+    "year": 2026,
+    "tag": "Worlds 2026",
+    "name": "World Championships of Warhammer 2026",
+    "location": "Barcelona",
+    "venue": "Fira de Barcelona Montjuïc",
+    "dates": "Dec 3–6, 2026",
+    "fieldSize": 1001,
+    "sources": {
+      "listhammer": "https://listhammer.info/wcw-2026",
+      "bcp": "https://www.bestcoastpairings.com/event/ej81ECrIXoRh"
+    },
+    "footnote": "Tristan Spencer (Blood Legion + Warptide) was on the Nov 29 field but is no longer listed on the live event pages, so he is not shown here.",
+    "lists": [
+      {
+        "id": "4e93fb224fab70661a",
+        "player": "Christopher Langton",
+        "itcRank": 15,
+        "region": "United Kingdom",
+        "detachment": "Warptide + Scintillating Legion",
+        "disposition": "Priority Assets",
+        "group": 14,
+        "tier": "A",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/4e93fb224fab70661a",
+        "listName": "scint",
+        "list": "scint (2000 points)\nChaos Daemons\nScintillating Legion and Warptide (3 Detachment Points)\nPriority Assets\nStrike Force (2000 points)\nCHARACTERS\nBe’lakor\n390 points\n• Warlord\n• 1x Betraying Shades\n1x The Blade of Shadows\nDaemon Prince of Chaos with Wings\n215 points\n• Daemonic Allegiance: Tzeentch\n• 1x Hellforged weapons\n1x Infernal cannon\n• Enhancement: Neverblade\nLord of Change\n335 points\n• 1x Bolt of Change\n1x Rod of sorcery\n1x Staff of Tzeentch\n• Enhancement: Inescapable Eye\nLord of Change\n320 points\n• 1x Bolt of Change\n1x Rod of sorcery\n1x Staff of Tzeentch\nLord of Change\n370 points\n• 1x Bolt of Change\n1x Rod of sorcery\n1x Staff of Tzeentch\n• Enhancement: Improbable Shield (Aura)\nOTHER DATASHEETS\nBeasts of Nurgle\n80 points\n• 1x Putrid appendages\nFlamers\n65 points\n• 1x Pyrocaster\n• 1x Flamer mouths\n1x Flickering flames\n• 2x Flamer\n• 2x Flamer mouths\n2x Flickering flames\nFlamers\n65 points\n• 1x Pyrocaster\n• 1x Flamer mouths\n1x Flickering flames\n• 2x Flamer\n• 2x Flamer mouths\n2x Flickering flames\nScreamers\n80 points\n• 3x Screamer\n• 3x Lamprey bite\nScreamers\n80 points\n• 3x Screamer\n• 3x Lamprey bite"
+      },
+      {
+        "id": "efa72ae80da8026eba",
+        "player": "David T.",
+        "itcRank": 287,
+        "region": "Northern America",
+        "detachment": "Shadow Legion + Cavalcade of Chaos",
+        "disposition": "Purge the Foe",
+        "group": 8,
+        "tier": "A",
+        "pts": 1995,
+        "link": "https://listhammer.info/list/efa72ae80da8026eba",
+        "listName": "Arise, arise, Riders of Khorne! Fell deeds awake, fire and slaughter! Spear shall be shaken, shield be splintered, a sword-day, a red day, ere the sun rises! Ride now, ride now! Ride to ruin and the world's ending!",
+        "list": "Arise, arise, Riders of Khorne! Fell deeds awake, fire and slaughter! Spear shall be shaken, shield be splintered, a sword-day, a red day, ere the sun rises! Ride now, ride now! Ride to ruin and the world's ending! (1995 points)\nChaos Daemons\nCavalcade of Chaos and Shadow Legion (3 Detachment Points)\nPurge the Foe\nStrike Force (2000 points)\nAttached Units\nAttached Unit 1\nSkullmaster\n110 points\n• Attached as: Leader (Character)\n• Warlord\n• 1x Blade of blood\n1x Juggernaut’s bladed horn\n• Enhancement: Leaping Shadows\nBloodcrushers\n250 points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n• 1x Hellblade\n1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n• 1x Daemonic Icon\n5x Hellblade\n1x Instrument of Chaos\n5x Juggernaut’s bladed horn\nAttached Unit 2\nSkullmaster\n95 points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n1x Juggernaut’s bladed horn\n• Enhancement: Soul-shattering Charge (Upgrade)\nBloodcrushers\n210 points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n• 1x Hellblade\n1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n• 1x Daemonic Icon\n5x Hellblade\n1x Instrument of Chaos\n5x Juggernaut’s bladed horn\nAttached Unit 3\nSkullmaster\n95 points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n1x Juggernaut’s bladed horn\n• Enhancement: Soul-shattering Charge (Upgrade)\nBloodcrushers\n210 points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n• 1x Hellblade\n1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n• 1x Daemonic Icon\n5x Hellblade\n1x Instrument of Chaos\n5x Juggernaut’s bladed horn\nCHARACTERS\nRendmaster on Blood Throne\n160 points\n• 1x Attendants’ hellblades\n1x Blade of blood\nRendmaster on Blood Throne\n160 points\n• 1x Attendants’ hellblades\n1x Blade of blood\nBATTLELINE\nNurglings\n45 points\n• 3x Nurgling Swarm\n• 3x Diseased claws and teeth\nNurglings\n45 points\n• 3x Nurgling Swarm\n• 3x Diseased claws and teeth\nNurglings\n90 points\n• 6x Nurgling Swarm\n• 6x Diseased claws and teeth\nOTHER DATASHEETS\nBeasts of Nurgle\n80 points\n• 1x Putrid appendages\nSeekers\n155 points\n• 1x Heartseeker\n• 1x Lashing tongue\n1x Slashing claws\n• 9x Seeker\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Lashing tongue\n9x Slashing claws\nSeekers\n155 points\n• 1x Heartseeker\n• 1x Lashing tongue\n1x Slashing claws\n• 9x Seeker\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Lashing tongue\n9x Slashing claws\nSeekers\n85 points\n• 1x Heartseeker\n• 1x Lashing tongue\n1x Slashing claws\n• 4x Seeker\n• 1x Daemonic Icon\n1x Instrument of Chaos\n4x Lashing tongue\n4x Slashing claws\nALLIED UNITS\nCultist Mob\n50 points\n• 1x Cultist Champion\n• 1x Autopistol\n1x Brutal assault weapon\n• 9x Chaos Cultist\n• 9x Autopistol\n9x Brutal assault weapon"
+      },
+      {
+        "id": "e59ee6e435339898fb",
+        "player": "Niklas Fritschen",
+        "itcRank": 324,
+        "region": "Western Europe",
+        "detachment": "Daemonic Incursion",
+        "disposition": "Take and Hold",
+        "group": 9,
+        "tier": "A",
+        "pts": 1995,
+        "link": "https://listhammer.info/list/e59ee6e435339898fb",
+        "listName": "Let's be real, who the **** is gonna take this meta serious? Look at these pretty pretty models and enjoy tabling me by T2",
+        "list": "Let's be real, who the **** is gonna take this meta serious? Look at these pretty pretty models and enjoy tabling me by T2 (1,995 Points)\nChaos Daemons\nDaemonic Incursion (3 Detachment Points)\nTake and Hold\nStrike Force (2,000 Points)\nCHARACTERS\n\"Moaning Myrtle\" Be'lakor\n390 Points\n\"Shrek\" Great Unclean One\n295 Points\n• 1x Bileblade\n• 1x Bilesword\n• Enhancements: The Endless Gift\n\"Gandalf with a Glock\" Lord of Change\n345 Points\n• 1x Rod of sorcery\n• Enhancements: The Everstave\n\"Lightning McQueen\" Shalaxi Helbane\n315 Points\n\"Broly\" Skarbrand\n330 Points\nOTHER DATASHEETS\nBeasts of Nurgle\n80 Points\nBeasts of Nurgle\n80 Points\nBeasts of Nurgle\n80 Points\nFlesh Hounds\n80 Points\n• 4x Flesh Hound"
+      },
+      {
+        "id": "13d095139d434d1b79",
+        "player": "Derrick Ramsey",
+        "itcRank": 363,
+        "region": "Northern America",
+        "detachment": "Plague Legion + Warptide",
+        "disposition": "Take and Hold",
+        "group": 7,
+        "tier": "A",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/13d095139d434d1b79",
+        "listName": "Are you shocked to see me?",
+        "list": "Are you shocked to see me? (2000 points)\nChaos Daemons\nPlague Legion and Warptide (3 Detachment Points)\nTake and Hold\nStrike Force (2000 points)\nAttached Units\nAttached Unit 1\nSloppity Bilepiper\n70 points\n• Attached as: Leader (Character)\n• 1x Marotter\n• Enhancement: Cankerblight (Aura)\nPlaguebearers\n115 points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Plaguesword\nCHARACTERS\nDaemon Prince of Chaos\n165 points\n• Daemonic Allegiance: Nurgle\n• 1x Hellforged weapons\n1x Infernal cannon\nGreat Unclean One\n300 points\n• Warlord\n• 1x Bilesword\n1x Plague flail\n1x Putrid vomit\n• Enhancement: Droning Shroud (Aura)\nRotigus\n280 points\n• 1x Gnarlrod\n1x Streams of brackish filth\nThe Changeling\n105 points\n• 1x Infernal Flames\n1x The Trickster’s Staff\nBATTLELINE\nNurglings\n90 points\n• 6x Nurgling Swarm\n• 6x Diseased claws and teeth\nNurglings\n45 points\n• 3x Nurgling Swarm\n• 3x Diseased claws and teeth\nNurglings\n45 points\n• 3x Nurgling Swarm\n• 3x Diseased claws and teeth\nPlaguebearers\n115 points\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Plaguesword\nOTHER DATASHEETS\nBeasts of Nurgle\n150 points\n• 2x Beast of Nurgle\n• 2x Putrid appendages\nBeasts of Nurgle\n150 points\n• 2x Beast of Nurgle\n• 2x Putrid appendages\nSkull Cannon\n100 points\n• 1x Attendants’ hellblades\n1x Biting maw\n1x Skull cannon\nALLIED UNITS\nWar Dog Stalker\n135 points\n• 1x Daemonbreath spear\n1x Havoc multi-launcher\n1x Slaughterclaw\nWar Dog Stalker\n135 points\n• 1x Daemonbreath spear\n1x Havoc multi-launcher\n1x Slaughterclaw"
+      },
+      {
+        "id": "4ba5c0085b79a90442",
+        "player": "Mike Pestilens",
+        "itcRank": 414,
+        "region": "Northern America",
+        "detachment": "Daemonic Incursion",
+        "disposition": "Take and Hold",
+        "group": 8,
+        "tier": "B",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/4ba5c0085b79a90442",
+        "listName": "it's honestly a good thing Space Marines are so busted rn because I can bring something just for fun instead of deluding myself into thinking I have any hope",
+        "list": "it's honestly a good thing Space Marines are so busted rn because I can bring something just for fun instead of deluding myself into thinking I have any hope (2000 points)\nChaos Daemons\nDaemonic Incursion (3 Detachment Points)\nTake and Hold\nStrike Force (2000 points)\nAttached Units\nAttached Unit 1\nSloppity Bilepiper\n55 points\n• Attached as: Leader (Character)\n• 1x Marotter\nPlaguebearers\n115 points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 9x Plaguesword\nIcon and Instrument\nCHARACTERS\nBe’lakor\n390 points\n• Warlord\n• 1x Betraying Shades\n1x The Blade of Shadows\nGreat Unclean One\n295 points\n• 1x Bileblade\n1x Bilesword\n1x Putrid vomit\n• Enhancement: The Endless Gift\nLord of Change\n345 points\n• 1x Bolt of Change\n1x Rod of sorcery\n1x Staff of Tzeentch\n• Enhancement: The Everstave\nRotigus\n280 points\n• 1x Gnarlrod\n1x Streams of brackish filth\nThe Masque of Slaanesh\n95 points\n• 1x Serrated claws\nBATTLELINE\nNurglings\n45 points\n• 3x Nurgling Swarm\n• 3x Diseased claws and teeth\nPlaguebearers\n115 points\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 9x Plaguesword\nIcon and Instrument\nOTHER DATASHEETS\nFlamers\n65 points\n• 1x Pyrocaster\n• 1x Flamer mouths\n1x Flickering flames\n• 2x Flamer\n• 2x Flamer mouths\n2x Flickering flames\nSkull Cannon\n100 points\n• 1x Attendants’ hellblades\n1x Biting maw\n1x Skull cannon\nSkull Cannon\n100 points\n• 1x Attendants’ hellblades\n1x Biting maw\n1x Skull cannon"
+      },
+      {
+        "id": "46fd499585cded7098",
+        "player": "Blair Macdonald",
+        "itcRank": 634,
+        "region": "Northern America",
+        "detachment": "Blood Legion + Cavalcade of Chaos",
+        "disposition": "Disruption",
+        "group": 7,
+        "tier": "B",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/46fd499585cded7098",
+        "listName": "CRUSH ON YOU",
+        "list": "CRUSH ON YOU (2000 points)\nChaos Daemons\nBlood Legion and Cavalcade of Chaos (3 Detachment Points)\nDisruption\nStrike Force (2000 points)\nAttached Units\nAttached Unit 1\nSkullmaster\n95 points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n1x Juggernaut’s bladed horn\n• Enhancement: Apocalyptic Steeds (Upgrade)\nBloodcrushers\n210 points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n• 1x Hellblade\n1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n• 1x Daemonic Icon\n5x Hellblade\n1x Instrument of Chaos\n5x Juggernaut’s bladed horn\nAttached Unit 2\nSkullmaster\n95 points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n1x Juggernaut’s bladed horn\n• Enhancement: Soul-shattering Charge (Upgrade)\nBloodcrushers\n250 points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n• 1x Hellblade\n1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n• 1x Daemonic Icon\n5x Hellblade\n1x Instrument of Chaos\n5x Juggernaut’s bladed horn\nAttached Unit 3\nSkullmaster\n100 points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n1x Juggernaut’s bladed horn\n• Enhancement: Brazenmaw\nBloodcrushers\n210 points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n• 1x Hellblade\n1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n• 1x Daemonic Icon\n5x Hellblade\n1x Instrument of Chaos\n5x Juggernaut’s bladed horn\nCHARACTERS\nBloodmaster\n65 points\n• 1x Blade of blood\nRendmaster on Blood Throne\n185 points\n• 1x Attendants’ hellblades\n1x Blade of blood\n• Enhancement: Slaughterthirst (Aura)\nSkarbrand\n330 points\n• Warlord\n• 1x Bellow of endless fury\n1x Slaughter and Carnage\nOTHER DATASHEETS\nFlesh Hounds\n80 points\n• 1x Gore Hound\n• 1x Burning roar\n1x Collar of Khorne\n1x Gore-drenched fangs\n• 4x Flesh Hound\n• 4x Collar of Khorne\n4x Gore-drenched fangs\nFlesh Hounds\n80 points\n• 1x Gore Hound\n• 1x Burning roar\n1x Collar of Khorne\n1x Gore-drenched fangs\n• 4x Flesh Hound\n• 4x Collar of Khorne\n4x Gore-drenched fangs\nSkull Cannon\n100 points\n• 1x Attendants’ hellblades\n1x Biting maw\n1x Skull cannon\nSkull Cannon\n100 points\n• 1x Attendants’ hellblades\n1x Biting maw\n1x Skull cannon\nSkull Cannon\n100 points\n• 1x Attendants’ hellblades\n1x Biting maw\n1x Skull cannon"
+      },
+      {
+        "id": "0a26cfa3724fbe4490",
+        "player": "David Coderch",
+        "itcRank": 879,
+        "region": "Southern Europe",
+        "detachment": "Blood Legion + Lords of the Warp",
+        "disposition": "Purge the Foe",
+        "group": 2,
+        "tier": "A",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/0a26cfa3724fbe4490",
+        "listName": "khorne Party",
+        "list": "khorne Party (2000 points)\nChaos Daemons\nBlood Legion and Lords of the Warp (3 Detachment Points)\nPurge the Foe\nStrike Force (2000 points)\nAttached Units\nAttached Unit 1\nBloodmaster\n80 points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n• Enhancement: Brazenmaw\nBloodletters\n110 points\n• Attached as: Bodyguard (Battleline)\n• 1x Bloodreaper\n• 1x Hellblade\n• 9x Bloodletter\n• 1x Daemonic Icon\n9x Hellblade\n1x Instrument of Chaos\nAttached Unit 2\nBloodmaster\n65 points\n• Attached as: Leader (Character)\n• 1x Blade of blood\nBloodletters\n110 points\n• Attached as: Bodyguard (Battleline)\n• 1x Bloodreaper\n• 1x Hellblade\n• 9x Bloodletter\n• 1x Daemonic Icon\n9x Hellblade\n1x Instrument of Chaos\nAttached Unit 3\nBloodmaster\n65 points\n• Attached as: Leader (Character)\n• 1x Blade of blood\nBloodletters\n110 points\n• Attached as: Bodyguard (Battleline)\n• 1x Bloodreaper\n• 1x Hellblade\n• 9x Bloodletter\n• 1x Daemonic Icon\n9x Hellblade\n1x Instrument of Chaos\nCHARACTERS\nBloodthirster\n340 points\n• 1x Great axe of Khorne\n1x Hellfire breath\n• Enhancement: Fury’s Cage\nRendmaster on Blood Throne\n170 points\n• 1x Attendants’ hellblades\n1x Blade of blood\n• Enhancement: Swollen with Power (Upgrade)\nRendmaster on Blood Throne\n160 points\n• 1x Attendants’ hellblades\n1x Blade of blood\nSkarbrand\n330 points\n• Warlord\n• 1x Bellow of endless fury\n1x Slaughter and Carnage\nBATTLELINE\nBloodletters\n110 points\n• 1x Bloodreaper\n• 1x Hellblade\n• 9x Bloodletter\n• 1x Daemonic Icon\n9x Hellblade\n1x Instrument of Chaos\nBloodletters\n110 points\n• 1x Bloodreaper\n• 1x Hellblade\n• 9x Bloodletter\n• 1x Daemonic Icon\n9x Hellblade\n1x Instrument of Chaos\nOTHER DATASHEETS\nFlesh Hounds\n80 points\n• 1x Gore Hound\n• 1x Burning roar\n1x Collar of Khorne\n1x Gore-drenched fangs\n• 4x Flesh Hound\n• 4x Collar of Khorne\n4x Gore-drenched fangs\nFlesh Hounds\n80 points\n• 1x Gore Hound\n• 1x Burning roar\n1x Collar of Khorne\n1x Gore-drenched fangs\n• 4x Flesh Hound\n• 4x Collar of Khorne\n4x Gore-drenched fangs\nFlesh Hounds\n80 points\n• 1x Gore Hound\n• 1x Burning roar\n1x Collar of Khorne\n1x Gore-drenched fangs\n• 4x Flesh Hound\n• 4x Collar of Khorne\n4x Gore-drenched fangs"
+      },
+      {
+        "id": "0e5b70644fd47701c0",
+        "player": "Shane Watts",
+        "itcRank": 908,
+        "region": "Northern America",
+        "detachment": "Plague Legion + Warptide",
+        "disposition": "Take and Hold",
+        "group": 2,
+        "tier": "C",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/0e5b70644fd47701c0",
+        "listName": "Smiley Poop Emoji",
+        "list": "Smiley Poop Emoji (2,000 Points)\nChaos Daemons\nPlague Legion and Warptide (3 Detachment Points)\nTake and Hold\nStrike Force (2,000 Points)\nATTACHED UNITS\nAttached unit 1\nSloppity Bilepiper\n70 Points\n• Attached as: Leader (Character)\n• 1x Marotter\n• Enhancements: Cankerblight (Aura)\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 2\nPoxbringer\n60 Points\n• Attached as: Leader (Character)\n• 1x Foul balesword\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 3\nPoxbringer\n60 Points\n• Attached as: Leader (Character)\n• 1x Foul balesword\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 4\nEpidemius\n80 Points\n• Attached as: Leader (Character)\n• 1x Balesword and Nurgling attendants\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 5\nPoxbringer\n70 Points\n• Attached as: Leader (Character)\n• 1x Foul balesword\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nCHARACTERS\nGreat Unclean One\n300 Points\n• Warlord\n• 1x Bileblade\n• 1x Bilesword\n• 1x Putrid vomit\n• Enhancements: Droning Shroud (Aura)\nRotigus\n280 Points\n• 1x Gnarlrod\n• 1x Streams of brackish filth\nBATTLELINE\nBlue Horrors\n125 Points\n• 10x Blue Horror\n◦ 10x Blue claws\n◦ 10x Coruscating blue flames\nOTHER DATASHEETS\nFlesh Hounds\n80 Points\n• 1x Gore Hound\n◦ 1x Burning roar\n◦ 1x Collar of Khorne\n◦ 1x Gore-drenched fangs\n• 4x Flesh Hound\n◦ 4x Collar of Khorne\n◦ 4x Gore-drenched fangs\nSkull Cannon\n100 Points\n• 1x Attendants’ hellblades\n• 1x Biting maw\n• 1x Skull cannon\nSkull Cannon\n100 Points\n• 1x Attendants’ hellblades\n• 1x Biting maw\n• 1x Skull cannon\nSkull Cannon\n100 Points\n• 1x Attendants’ hellblades\n• 1x Biting maw\n• 1x Skull cannon"
+      },
+      {
+        "id": "b599094cdd7cc0556f",
+        "player": "Lucas Wilson",
+        "itcRank": 1101,
+        "region": "Northern America",
+        "detachment": "Daemonic Incursion",
+        "disposition": "Take and Hold",
+        "group": 7,
+        "tier": "C",
+        "pts": 1985,
+        "link": "https://listhammer.info/list/b599094cdd7cc0556f",
+        "listName": "Banging 9s is intimidating, I'm more of a 7s kinda guy",
+        "list": "Banging 9s is intimidating, I'm more of a 7s kinda guy (1985 points)\nChaos Daemons\nDaemonic Incursion (3 Detachment Points)\nTake and Hold\nStrike Force (2000 points)\nCHARACTERS\nBe’lakor\n390 points\n• Warlord\n• 1x Betraying Shades\n1x The Blade of Shadows\nGreat Unclean One\n295 points\n• 1x Bilesword\n1x Plague flail\n1x Putrid vomit\n• Enhancement: The Endless Gift\nLord of Change\n345 points\n• 1x Bolt of Change\n1x Rod of sorcery\n1x Staff of Tzeentch\n• Enhancement: The Everstave\nLord of Change\n320 points\n• 1x Bolt of Change\n1x Rod of sorcery\n1x Staff of Tzeentch\nRotigus\n280 points\n• 1x Gnarlrod\n1x Streams of brackish filth\nBATTLELINE\nNurglings\n45 points\n• 3x Nurgling Swarm\n• 3x Diseased claws and teeth\nPlaguebearers\n115 points\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Plaguesword\nPlaguebearers\n115 points\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Plaguesword\nOTHER DATASHEETS\nFlesh Hounds\n80 points\n• 1x Gore Hound\n• 1x Burning roar\n1x Collar of Khorne\n1x Gore-drenched fangs\n• 4x Flesh Hound\n• 4x Collar of Khorne\n4x Gore-drenched fangs"
+      },
+      {
+        "id": "b43a6a532f6af40c00",
+        "player": "Sam Hellman",
+        "itcRank": 1462,
+        "region": "Northern America",
+        "detachment": "Plague Legion + Warptide",
+        "disposition": "Take and Hold",
+        "group": 1,
+        "tier": "C",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/b43a6a532f6af40c00",
+        "listName": "Character Cancer",
+        "list": "Character Cancer (2000 points)\nChaos Daemons\nPlague Legion and Warptide (3 Detachment Points)\nTake and Hold\nStrike Force (2000 points)\nAttached Units\nAttached Unit 1\nSloppity Bilepiper\n70 points\n• Attached as: Leader (Character)\n• 1x Marotter\n• Enhancement: Cankerblight (Aura)\nPlaguebearers\n115 points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Plaguesword\nAttached Unit 2\nPoxbringer\n60 points\n• Attached as: Leader (Character)\n• 1x Foul balesword\nPlaguebearers\n115 points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Plaguesword\nAttached Unit 3\nPoxbringer\n60 points\n• Attached as: Leader (Character)\n• 1x Foul balesword\nPlaguebearers\n115 points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Plaguesword\nAttached Unit 4\nEpidemius\n80 points\n• Attached as: Leader (Character)\n• 1x Balesword and Nurgling attendants\nPlaguebearers\n115 points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n• 1x Plaguesword\n• 9x Plaguebearer\n• 1x Daemonic Icon\n1x Instrument of Chaos\n9x Plaguesword\nCHARACTERS\nChangecaster\n60 points\n• 1x Arcane Fireball\n1x Herald combat weapon\nChangecaster\n60 points\n• 1x Arcane Fireball\n1x Herald combat weapon\nGreat Unclean One\n285 points\n• Warlord\n• 1x Bileblade\n1x Bilesword\n1x Putrid vomit\n• Enhancement: Font of Spores (Aura)\nRotigus\n280 points\n• 1x Gnarlrod\n1x Streams of brackish filth\nSloppity Bilepiper\n55 points\n• 1x Marotter\nBATTLELINE\nBlue Horrors\n125 points\n• 10x Blue Horror\n• 10x Blue claws\n10x Coruscating blue flames\nBlue Horrors\n125 points\n• 10x Blue Horror\n• 10x Blue claws\n10x Coruscating blue flames\nOTHER DATASHEETS\nFlesh Hounds\n80 points\n• 1x Gore Hound\n• 1x Burning roar\n1x Collar of Khorne\n1x Gore-drenched fangs\n• 4x Flesh Hound\n• 4x Collar of Khorne\n4x Gore-drenched fangs\nSkull Cannon\n100 points\n• 1x Attendants’ hellblades\n1x Biting maw\n1x Skull cannon\nSkull Cannon\n100 points\n• 1x Attendants’ hellblades\n1x Biting maw\n1x Skull cannon"
+      },
+      {
+        "id": "638cd90c5ecc1cdaaf",
+        "player": "Kody Drake",
+        "itcRank": 1466,
+        "region": "Northern America",
+        "detachment": "Plague Legion + Lords of the Warp",
+        "disposition": "Take and Hold",
+        "group": 16,
+        "tier": "C",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/638cd90c5ecc1cdaaf",
+        "listName": "Plague Legion",
+        "list": "Plague Legion (2,000 Points)\nChaos Daemons\nLords of the Warp and Plague Legion (3 Detachment Points)\nTake and Hold\nStrike Force (2,000 Points)\nATTACHED UNITS\nAttached unit 1\nEpidemius\n80 Points\n• Attached as: Leader (Character)\n• 1x Balesword and Nurgling attendants\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 2\nPoxbringer\n60 Points\n• Attached as: Leader (Character)\n• 1x Foul balesword\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 3\nPoxbringer\n75 Points\n• Attached as: Leader (Character)\n• 1x Foul balesword\n• Enhancements: Cankerblight (Aura)\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nCHARACTERS\nGreat Unclean One\n285 Points\n• 1x Bilesword\n• 1x Plague flail\n• 1x Putrid vomit\n• Enhancements: Font of Spores (Aura)\nGreat Unclean One\n265 Points\n• 1x Bilesword\n• 1x Plague flail\n• 1x Putrid vomit\nRotigus\n280 Points\n• Warlord\n• 1x Gnarlrod\n• 1x Streams of brackish filth\nThe Changeling\n105 Points\n• 1x Infernal Flames\n• 1x The Trickster’s Staff\nBATTLELINE\nNurglings\n45 Points\n• 3x Nurgling Swarm\n◦ 3x Diseased claws and teeth\nOTHER DATASHEETS\nBeasts of Nurgle\n80 Points\n• 1x Putrid appendages\nBeasts of Nurgle\n80 Points\n• 1x Putrid appendages\nSkull Cannon\n100 Points\n• 1x Attendants’ hellblades\n• 1x Biting maw\n• 1x Skull cannon\nSkull Cannon\n100 Points\n• 1x Attendants’ hellblades\n• 1x Biting maw\n• 1x Skull cannon\nSkull Cannon\n100 Points\n• 1x Attendants’ hellblades\n• 1x Biting maw\n• 1x Skull cannon"
+      },
+      {
+        "id": "8d142338d3de614811",
+        "player": "Jorge Urbina",
+        "itcRank": 2915,
+        "region": "South America",
+        "detachment": "Shadow Legion + Lords of the Warp",
+        "disposition": "Purge the Foe",
+        "group": 7,
+        "tier": "B",
+        "pts": 1995,
+        "link": "https://listhammer.info/list/8d142338d3de614811",
+        "listName": "Quería disparar así que compré un robot",
+        "list": "Quería disparar así que compré un robot (1.995 Points)\nChaos Daemons\nLords of the Warp and Shadow Legion (3 Detachment Points)\nPurge the Foe\nStrike Force (2.000 Points)\nATTACHED UNITS\nAttached unit 1\nBloodmaster\n65 Points\n• Attached as: Leader (Character)\n• 1x Blade of blood\nBloodletters\n110 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Bloodreaper\n◦ 1x Hellblade\n• 9x Bloodletter\n◦ 1x Daemonic Icon\n◦ 9x Hellblade\n◦ 1x Instrument of Chaos\nAttached unit 2\nBloodmaster\n65 Points\n• Attached as: Leader (Character)\n• 1x Blade of blood\nBloodletters\n110 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Bloodreaper\n◦ 1x Hellblade\n• 9x Bloodletter\n◦ 1x Daemonic Icon\n◦ 9x Hellblade\n◦ 1x Instrument of Chaos\nAttached unit 3\nBloodmaster\n65 Points\n• Attached as: Leader (Character)\n• 1x Blade of blood\nBloodletters\n110 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Bloodreaper\n◦ 1x Hellblade\n• 9x Bloodletter\n◦ 1x Daemonic Icon\n◦ 9x Hellblade\n◦ 1x Instrument of Chaos\nCHARACTERS\nBloodthirster\n350 Points\n• Warlord\n• 1x Great axe of Khorne\n• 1x Hellfire breath\n• Enhancements: Fade to Darkness\nRendmaster on Blood Throne\n160 Points\n• 1x Attendants’ hellblades\n• 1x Blade of blood\nRendmaster on Blood Throne\n160 Points\n• 1x Attendants’ hellblades\n• 1x Blade of blood\nBATTLELINE\nNurglings\n45 Points\n• 3x Nurgling Swarm\n◦ 3x Diseased claws and teeth\nNurglings\n45 Points\n• 3x Nurgling Swarm\n◦ 3x Diseased claws and teeth\nOTHER DATASHEETS\nBloodcrushers\n95 Points\n• 1x Bloodhunter\n◦ 1x Hellblade\n◦ 1x Juggernaut’s bladed horn\n• 2x Bloodcrusher\n◦ 1x Daemonic Icon\n◦ 2x Hellblade\n◦ 1x Instrument of Chaos\n◦ 2x Juggernaut’s bladed horn\nALLIED UNITS\nCultist Mob\n50 Points\n• 1x Cultist Champion\n◦ 1x Autopistol\n◦ 1x Brutal assault weapon\n• 9x Chaos Cultist\n◦ 9x Autopistol\n◦ 9x Brutal assault weapon\nCultist Mob\n50 Points\n• 1x Cultist Champion\n◦ 1x Autopistol\n◦ 1x Brutal assault weapon\n• 9x Chaos Cultist\n◦ 9x Autopistol\n◦ 9x Brutal assault weapon\nCultist Mob\n50 Points\n• 1x Cultist Champion\n◦ 1x Autopistol\n◦ 1x Brutal assault weapon\n• 9x Chaos Cultist\n◦ 9x Autopistol\n◦ 9x Brutal assault weapon\nKnight Despoiler\n380 Points\n• 1x Despoiler battle cannon\n• 1x Despoiler battle cannon\n• 1x Diabolus heavy stubber\n• 1x Diabolus heavy stubber\n• 1x Diabolus heavy stubber\n• 1x Ruinspear rocket pod\n• 1x Titanic feet\nSorcerer in Terminator Armour\n85 Points\n• 1x Chaos Familiar\n• 1x Combi-bolter\n• 1x Force weapon\n• 1x Infernal Gaze"
+      },
+      {
+        "id": "934220b70da4bcbb36",
+        "player": "Lara Silva",
+        "itcRank": 4335,
+        "region": "Southern Europe",
+        "detachment": "Warptide + Scintillating Legion",
+        "disposition": "Priority Assets",
+        "group": 9,
+        "tier": "C",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/934220b70da4bcbb36",
+        "listName": "Chaos Daemons",
+        "list": "Chaos Daemons\nScintillating Legion and Warptide (3 Detachment Points)\nPriority Assets\nStrike Force (2000 points)\nCHARACTERS\nBe’lakor\n390 points\n• Warlord\n• 1x Betraying Shades\n1x The Blade of Shadows\nDaemon Prince of Chaos with Wings\n215 points\n• Daemonic Allegiance: Tzeentch\n• 1x Hellforged weapons\n1x Infernal cannon\n• Enhancement: Neverblade\nLord of Change\n335 points\n• 1x Bolt of Change\n1x Rod of sorcery\n1x Staff of Tzeentch\n• Enhancement: Inescapable Eye\nLord of Change\n320 points\n• 1x Bolt of Change\n1x Rod of sorcery\n1x Staff of Tzeentch\nLord of Change\n370 points\n• 1x Bolt of Change\n1x Rod of sorcery\n1x Staff of Tzeentch\n• Enhancement: Improbable Shield (Aura)\nOTHER DATASHEETS\nBeasts of Nurgle\n80 points\n• 1x Putrid appendages\nFlamers\n65 points\n• 1x Pyrocaster\n• 1x Flamer mouths\n1x Flickering flames\n• 2x Flamer\n• 2x Flamer mouths\n2x Flickering flames\nFlamers\n65 points\n• 1x Pyrocaster\n• 1x Flamer mouths\n1x Flickering flames\n• 2x Flamer\n• 2x Flamer mouths\n2x Flickering flames\nScreamers\n80 points\n• 3x Screamer\n• 3x Lamprey bite\nScreamers\n80 points\n• 3x Screamer\n• 3x Lamprey bite"
+      },
+      {
+        "id": "d5d7918eda0331bf95",
+        "player": "Scott Nagao",
+        "itcRank": 4341,
+        "region": "Northern America",
+        "detachment": "Plague Legion + Warptide",
+        "disposition": "Take and Hold",
+        "group": 2,
+        "tier": "D",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/d5d7918eda0331bf95",
+        "listName": "Battleshock isn’t a real rule anyway",
+        "list": "Battleshock isn’t a real rule anyway (2,000 Points)\nChaos Daemons\nPlague Legion and Warptide (3 Detachment Points)\nTake and Hold\nStrike Force (2,000 Points)\nATTACHED UNITS\nAttached unit 1\nEpidemius\n80 Points\n• Attached as: Leader (Character)\n• 1x Balesword and Nurgling attendants\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 2\nPoxbringer\n60 Points\n• Attached as: Leader (Character)\n• 1x Foul balesword\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 3\nPoxbringer\n60 Points\n• Attached as: Leader (Character)\n• 1x Foul balesword\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 4\nPoxbringer\n70 Points\n• Attached as: Leader (Character)\n• 1x Foul balesword\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nAttached unit 5\nSloppity Bilepiper\n70 Points\n• Attached as: Leader (Character)\n• 1x Marotter\n• Enhancements: Cankerblight (Aura)\nPlaguebearers\n115 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Plagueridden\n◦ 1x Plaguesword\n• 9x Plaguebearer\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Plaguesword\nCHARACTERS\nGreat Unclean One\n300 Points\n• 1x Bilesword\n• 1x Plague flail\n• 1x Putrid vomit\n• Enhancements: Droning Shroud (Aura)\nRotigus\n280 Points\n• Warlord\n• 1x Gnarlrod\n• 1x Streams of brackish filth\nBATTLELINE\nBlue Horrors\n125 Points\n• 10x Blue Horror\n◦ 10x Blue claws\n◦ 10x Coruscating blue flames\nOTHER DATASHEETS\nFlesh Hounds\n80 Points\n• 1x Gore Hound\n◦ 1x Burning roar\n◦ 1x Collar of Khorne\n◦ 1x Gore-drenched fangs\n• 4x Flesh Hound\n◦ 4x Collar of Khorne\n◦ 4x Gore-drenched fangs\nSkull Cannon\n100 Points\n• 1x Attendants’ hellblades\n• 1x Biting maw\n• 1x Skull cannon\nSkull Cannon\n100 Points\n• 1x Attendants’ hellblades\n• 1x Biting maw\n• 1x Skull cannon\nSkull Cannon\n100 Points\n• 1x Attendants’ hellblades\n• 1x Biting maw\n• 1x Skull cannon"
+      },
+      {
+        "id": "568773b468bb115b3d",
+        "player": "Matej \"Amon\" Rek",
+        "itcRank": 6151,
+        "region": "Eastern Europe",
+        "detachment": "Warptide + Legion of Excess",
+        "disposition": "Reconnaissance",
+        "group": 6,
+        "tier": "B",
+        "pts": 1995,
+        "link": "https://listhammer.info/list/568773b468bb115b3d",
+        "listName": "Five Greater Daemons? I call that restraint.",
+        "list": "Five Greater Daemons? I call that restraint.\n(1 995 Points)\nChaos Daemons\nLegion of Excess and Warptide (3 Detachment Points)\nReconnaissance\nStrike Force (2 000 Points)\nCHARACTERS\nKeeper of Secrets\n265 Points\n• 1x Living whip\n• 1x Phantasmagoria\n• 1x Snapping claws\n• 1x Witstealer sword\nKeeper of Secrets\n265 Points\n• 1x Living whip\n• 1x Phantasmagoria\n• 1x Snapping claws\n• 1x Witstealer sword\nKeeper of Secrets\n280 Points\n• 1x Living whip\n• 1x Phantasmagoria\n• 1x Snapping claws\n• 1x Witstealer sword\nShalaxi Helbane\n315 Points\n• Warlord\n• 1x Lash of Slaanesh\n• 1x Pavane of Slaanesh\n• 1x Snapping claws\n• 1x Soulpiercer\nSkarbrand\n330 Points\n• 1x Bellow of endless fury\n• 1x Slaughter and Carnage\nBATTLELINE\nDaemonettes\n100 Points\n• 1x Alluress\n◦ 1x Slashing claws\n• 9x Daemonette\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Slashing claws\nDaemonettes\n100 Points\n• 1x Alluress\n◦ 1x Slashing claws\n• 9x Daemonette\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Slashing claws\nDaemonettes\n100 Points\n• 1x Alluress\n◦ 1x Slashing claws\n• 9x Daemonette\n◦ 1x Daemonic Icon\n◦ 1x Instrument of Chaos\n◦ 9x Slashing claws\nOTHER DATASHEETS\nBeasts of Nurgle\n80 Points\n• 1x Putrid appendages\nFlesh Hounds\n80 Points\n• 1x Gore Hound\n◦ 1x Burning roar\n◦ 1x Collar of Khorne\n◦ 1x Gore-drenched fangs\n• 4x Flesh Hound\n◦ 4x Collar of Khorne\n◦ 4x Gore-drenched fangs\nFlesh Hounds\n80 Points\n• 1x Gore Hound\n◦ 1x Burning roar\n◦ 1x Collar of Khorne\n◦ 1x Gore-drenched fangs\n• 4x Flesh Hound\n◦ 4x Collar of Khorne\n◦ 4x Gore-drenched fangs"
+      },
+      {
+        "id": "2c3c44672b82d45e99",
+        "player": "Aleix Moya",
+        "itcRank": 6764,
+        "region": "Southern Europe",
+        "detachment": "Blood Legion + Cavalcade of Chaos",
+        "disposition": "Purge the Foe",
+        "group": 6,
+        "tier": "C",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/2c3c44672b82d45e99",
+        "listName": "https://youtu.be/uLeAot4Zrxo",
+        "list": "https://youtu.be/uLeAot4Zrxo\n (2000 points)\nChaos Daemons\nBlood Legion and Cavalcade of Chaos (3 Detachment Points)\nPurge the Foe\nStrike Force (2000 points)\nAttached Units\nAttached Unit 1\nSkullmaster\n100 points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n1x Juggernaut’s bladed horn\n• Enhancement: Brazenmaw\nBloodcrushers\n210 points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n• 1x Hellblade\n1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n• 1x Daemonic Icon\n5x Hellblade\n1x Instrument of Chaos\n5x Juggernaut’s bladed horn\nCHARACTERS\nBloodthirster\n340 points\n• 1x Great axe of Khorne\n1x Hellfire breath\n• Enhancement: Fury’s Cage\nRendmaster on Blood Throne\n185 points\n• 1x Attendants’ hellblades\n1x Blade of blood\n• Enhancement: Slaughterthirst (Aura)\nRendmaster on Blood Throne\n160 points\n• 1x Attendants’ hellblades\n1x Blade of blood\nSkarbrand\n330 points\n• Warlord\n• 1x Bellow of endless fury\n1x Slaughter and Carnage\nBATTLELINE\nNurglings\n45 points\n• 3x Nurgling Swarm\n• 3x Diseased claws and teeth\nOTHER DATASHEETS\nBloodcrushers\n210 points\n• 1x Bloodhunter\n• 1x Hellblade\n1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n• 1x Daemonic Icon\n5x Hellblade\n1x Instrument of Chaos\n5x Juggernaut’s bladed horn\nBloodcrushers\n260 points\n• Enhancement: Soul-shattering Charge (Upgrade)\n• 1x Bloodhunter\n• 1x Hellblade\n1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n• 1x Daemonic Icon\n5x Hellblade\n1x Instrument of Chaos\n5x Juggernaut’s bladed horn\nFlesh Hounds\n80 points\n• 1x Gore Hound\n• 1x Burning roar\n1x Collar of Khorne\n1x Gore-drenched fangs\n• 4x Flesh Hound\n• 4x Collar of Khorne\n4x Gore-drenched fangs\nFlesh Hounds\n80 points\n• 1x Gore Hound\n• 1x Burning roar\n1x Collar of Khorne\n1x Gore-drenched fangs\n• 4x Flesh Hound\n• 4x Collar of Khorne\n4x Gore-drenched fangs"
+      },
+      {
+        "id": "b35399eeab2b14fbf0",
+        "player": "Panos Papadopoulos",
+        "itcRank": 9961,
+        "region": "Southern Europe",
+        "detachment": "Cavalcade of Chaos + Scintillating Legion",
+        "disposition": "Priority Assets",
+        "group": 7,
+        "tier": "D",
+        "pts": 2000,
+        "link": "https://listhammer.info/list/b35399eeab2b14fbf0",
+        "listName": "Koop",
+        "list": "Koop (2.000 Points)\nChaos Daemons\nCavalcade of Chaos and Scintillating Legion (3 Detachment Points)\nPriority Assets\nStrike Force (2.000 Points)\nCHARACTERS\nBe’lakor\n390 Points\n• Warlord\n• 1x Betraying Shades\n• 1x The Blade of Shadows\nDaemon Prince of Chaos with Wings\n215 Points\n• Daemonic Allegiance: Tzeentch\n• 1x Hellforged weapons\n• 1x Infernal cannon\n• Enhancements: Neverblade\nLord of Change\n335 Points\n• 1x Bolt of Change\n• 1x Rod of sorcery\n• 1x Staff of Tzeentch\n• Enhancements: Inescapable Eye\nLord of Change\n350 Points\n• 1x Bolt of Change\n• 1x Rod of sorcery\n• 1x Staff of Tzeentch\n• Enhancements: Improbable Shield (Aura)\nLord of Change\n340 Points\n• 1x Bolt of Change\n• 1x Rod of sorcery\n• 1x Staff of Tzeentch\nOTHER DATASHEETS\nBeasts of Nurgle\n80 Points\n• 1x Putrid appendages\nFlamers\n65 Points\n• 1x Pyrocaster\n◦ 1x Flamer mouths\n◦ 1x Flickering flames\n• 2x Flamer\n◦ 2x Flamer mouths\n◦ 2x Flickering flames\nFlamers\n65 Points\n• 1x Pyrocaster\n◦ 1x Flamer mouths\n◦ 1x Flickering flames\n• 2x Flamer\n◦ 2x Flamer mouths\n◦ 2x Flickering flames\nScreamers\n80 Points\n• 3x Screamer\n◦ 3x Lamprey bite\nScreamers\n80 Points\n• 3x Screamer\n◦ 3x Lamprey bite"
+      },
+      {
+        "id": "9fb15b08ceff40e61b",
+        "player": "Eric Leung",
+        "itcRank": 18159,
+        "region": "Eastern Asia",
+        "detachment": "Daemonic Incursion",
+        "disposition": "Take and Hold",
+        "group": 9,
+        "tier": "D",
+        "pts": 1995,
+        "link": "https://listhammer.info/list/9fb15b08ceff40e61b",
+        "listName": "On Cow Cow",
+        "list": "On Cow Cow (1,995 Points)\nChaos Daemons\nDaemonic Incursion (3 Detachment Points)\nTake and Hold\nStrike Force (2,000 Points)\nATTACHED UNITS\nAttached unit 1\nSkullmaster\n85 Points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n• 1x Juggernaut’s bladed horn\nBloodcrushers\n210 Points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n◦ 1x Hellblade\n◦ 1x Juggernaut’s bladed horn\n• 5x Bloodcrusher\n◦ 1x Daemonic Icon\n◦ 5x Hellblade\n◦ 1x Instrument of Chaos\n◦ 5x Juggernaut’s bladed horn\nCHARACTERS\nBloodthirster\n320 Points\n• 1x Great axe of Khorne\n• 1x Hellfire breath\nBloodthirster\n320 Points\n• 1x Great axe of Khorne\n• 1x Hellfire breath\nKaranak\n70 Points\n• 1x Brass Collar of Bloody Vengeance\n• 1x Scalding roar\n• 1x Soul-rending fangs\nRendmaster on Blood Throne\n160 Points\n• 1x Attendants’ hellblades\n• 1x Blade of blood\nRendmaster on Blood Throne\n160 Points\n• 1x Attendants’ hellblades\n• 1x Blade of blood\nRendmaster on Blood Throne\n180 Points\n• 1x Attendants’ hellblades\n• 1x Blade of blood\nSkarbrand\n330 Points\n• Warlord\n• 1x Bellow of endless fury\n• 1x Slaughter and Carnage\nOTHER DATASHEETS\nFlesh Hounds\n80 Points\n• 1x Gore Hound\n◦ 1x Burning roar\n◦ 1x Collar of Khorne\n◦ 1x Gore-drenched fangs\n• 4x Flesh Hound\n◦ 4x Collar of Khorne\n◦ 4x Gore-drenched fangs\nFlesh Hounds\n80 Points\n• 1x Gore Hound\n◦ 1x Burning roar\n◦ 1x Collar of Khorne\n◦ 1x Gore-drenched fangs\n• 4x Flesh Hound\n◦ 4x Collar of Khorne\n◦ 4x Gore-drenched fangs"
+      },
+      {
+        "id": "6c9c334d87ed0d6b8b",
+        "player": "Bojan Donevski",
+        "itcRank": 23666,
+        "region": "Southern Europe",
+        "detachment": "Daemonic Incursion",
+        "disposition": "Take and Hold",
+        "group": 4,
+        "tier": "D",
+        "pts": 1990,
+        "link": "https://listhammer.info/list/6c9c334d87ed0d6b8b",
+        "listName": "10th edition Index army lost in 11th",
+        "list": "10th edition Index army lost in 11th (1,990 Points)\nChaos Daemons\nDaemonic Incursion (3 Detachment Points)\nTake and Hold\nStrike Force (2,000 Points)\nATTACHED UNITS\nAttached unit 1\nSkullmaster\n105 Points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n• 1x Juggernaut’s bladed horn\n• Enhancements: A’rgath, The King of Blades\nBloodcrushers\n95 Points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n◦ 1x Hellblade\n◦ 1x Juggernaut’s bladed horn\n• 2x Bloodcrusher\n◦ 1x Daemonic Icon\n◦ 2x Hellblade\n◦ 1x Instrument of Chaos\n◦ 2x Juggernaut’s bladed horn\nAttached unit 2\nSkullmaster\n85 Points\n• Attached as: Leader (Character)\n• 1x Blade of blood\n• 1x Juggernaut’s bladed horn\nBloodcrushers\n95 Points\n• Attached as: Bodyguard\n• 1x Bloodhunter\n◦ 1x Hellblade\n◦ 1x Juggernaut’s bladed horn\n• 2x Bloodcrusher\n◦ 1x Daemonic Icon\n◦ 2x Hellblade\n◦ 1x Instrument of Chaos\n◦ 2x Juggernaut’s bladed horn\nAttached unit 3\nBloodmaster\n65 Points\n• Attached as: Leader (Character)\n• 1x Blade of blood\nBloodletters\n110 Points\n• Attached as: Bodyguard (Battleline)\n• 1x Bloodreaper\n◦ 1x Hellblade\n• 9x Bloodletter\n◦ 1x Daemonic Icon\n◦ 9x Hellblade\n◦ 1x Instrument of Chaos\nCHARACTERS\nLord of Change\n345 Points\n• Warlord\n• 1x Bolt of Change\n• 1x Rod of sorcery\n• 1x Staff of Tzeentch\n• Enhancements: The Everstave\nRendmaster on Blood Throne\n160 Points\n• 1x Attendants’ hellblades\n• 1x Blade of blood\nRendmaster on Blood Throne\n160 Points\n• 1x Attendants’ hellblades\n• 1x Blade of blood\nShalaxi Helbane\n315 Points\n• 1x Lash of Slaanesh\n• 1x Pavane of Slaanesh\n• 1x Snapping claws\n• 1x Soulpiercer\nSkarbrand\n330 Points\n• 1x Bellow of endless fury\n• 1x Slaughter and Carnage\nBATTLELINE\nNurglings\n45 Points\n• 3x Nurgling Swarm\n◦ 3x Diseased claws and teeth\nOTHER DATASHEETS\nFlesh Hounds\n80 Points\n• 1x Gore Hound\n◦ 1x Burning roar\n◦ 1x Collar of Khorne\n◦ 1x Gore-drenched fangs\n• 4x Flesh Hound\n◦ 4x Collar of Khorne\n◦ 4x Gore-drenched fangs"
+      }
+    ]
+  }
+];
+
+(function () {
+  // Escape text for HTML insertion.
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c];
+    });
+  }
+  function formatRecord(w, l, d) {
+    d = d || 0;
+    return d ? (w + "-" + l + "-" + d) : (w + "-" + l);
+  }
+  function formatPts(n) {
+    return Number(n).toLocaleString("en-US");
+  }
+  function recordFor(year, id) {
+    var block = WORLDS_RECORDS[year];
+    if (block && block.records && block.records[id]) {
+      var r = block.records[id];
+      return { w: r[0] || 0, l: r[1] || 0, d: r[2] || 0 };
+    }
+    return { w: 0, l: 0, d: 0 };
+  }
+  var root = document.getElementById("worlds-root");
+  if (!root) return;
+  var html = "";
+  WORLDS_EVENTS.forEach(function (ev) {
+    var recBlock = WORLDS_RECORDS[ev.year] || {};
+    var updated = recBlock.updated || "";
+    html += '<section class="worlds-event" id="worlds-' + esc(ev.year) + '">';
+    html += "<h3>" + esc(ev.name) + "</h3>";
+    html += '<p class="worlds-meta">' + esc(ev.location);
+    if (ev.venue) html += " · " + esc(ev.venue);
+    html += " · " + esc(ev.dates) + " · <b>" + formatPts(ev.fieldSize) + " players</b></p>";
+    if (updated) {
+      html += '<p class="records-updated">Records updated: ' + esc(updated) + "</p>";
+    }
+    html += '<div class="wcw-list">';
+    (ev.lists || []).forEach(function (row) {
+      var rec = recordFor(ev.year, row.id);
+      html += '<article class="wcw-row">';
+      html += '<div class="wcw-top">';
+      html += '<span class="badge">' + esc(ev.tag) + "</span>";
+      html += '<span class="wcw-player">' + esc(row.player) + "</span>";
+      html += "</div>";
+      html += '<p class="wcw-det">' + esc(row.detachment) + "</p>";
+      if (row.listName) {
+        var shown = row.listName;
+        if (shown.length > 80) shown = shown.slice(0, 77) + "…";
+        html += '<p class="list-name">' + esc(shown) + "</p>";
+      }
+      html += '<div class="wcw-stats">';
+      html += '<span>Record: <span class="rec">' + esc(formatRecord(rec.w, rec.l, rec.d)) + "</span></span>";
+      html += "<span>" + esc(formatPts(row.pts)) + " pts</span>";
+      html += "<span>Group " + esc(row.group) + "</span>";
+      html += "<span>ITC #" + esc(row.itcRank) + "</span>";
+      if (row.disposition) html += "<span>" + esc(row.disposition) + "</span>";
+      if (row.region) html += "<span>" + esc(row.region) + "</span>";
+      if (row.link) html += '<span><a href="' + esc(row.link) + '">Listhammer</a></span>';
+      html += "</div>";
+      html += "<details><summary>View list</summary><pre></pre></details>";
+      html += "</article>";
+    });
+    html += "</div>";
+    if (ev.footnote) {
+      html += '<p class="wcw-footnote">' + esc(ev.footnote) + "</p>";
+    }
+    if (ev.sources) {
+      html += '<p class="wcw-footnote">Sources: ';
+      var bits = [];
+      if (ev.sources.listhammer) bits.push('<a href="' + esc(ev.sources.listhammer) + '">Listhammer event page</a>');
+      if (ev.sources.bcp) bits.push('<a href="' + esc(ev.sources.bcp) + '">Best Coast Pairings</a>');
+      html += bits.join(" · ") + ".</p>";
+    }
+    html += "</section>";
+  });
+  root.innerHTML = html;
+  // Fill list text via textContent so raw army lists stay exact.
+  var preNodes = root.querySelectorAll("article.wcw-row pre");
+  var i = 0;
+  WORLDS_EVENTS.forEach(function (ev) {
+    (ev.lists || []).forEach(function (row) {
+      if (preNodes[i]) preNodes[i].textContent = row.list || "";
+      i += 1;
+    });
+  });
+})();
+  </script>
+
   <h2>Featured lists</h2>
+  <div class="table-scroll">
   <table>
     <tr><th>Ep</th><th>Player</th><th>Event</th><th>Record</th><th>Detachments</th><th>Pts</th><th>The hook</th></tr>
     <tr><td>1</td><td>Matthieu Dinet</td><td>Grand Pitounerie 2</td><td class="win">Won event</td><td>—</td><td>—</td><td>18-Bloodcrusher list</td></tr>
@@ -54,8 +496,10 @@
     <tr><td>8</td><td>Logan Antonation</td><td>GUTI Majestic Beasties VI, Winnipeg, MB, Canada</td><td class="win">1st of 54 · 5-0</td><td>Shadow Legion + Warptide</td><td>1,995</td><td>“I come in peace” — Be'lakor, Bloodthirster, Great Unclean One, Rendmaster; allied Cultist Firebrands, Cultist Mob, Fellgor Beastmen (<a href="https://listhammer.info/list/7c69a18083b374a928">list</a>)</td></tr>
     <tr><td>8 (bonus)</td><td>Chris Jones</td><td>40k Iron Man, Farsley, England</td><td>5th of 32 · 4-1</td><td>Plague Legion + Warptide</td><td>2,000</td><td>“Slop til you drop” — allied Knight Despoiler; Rotigus, Great Unclean One, Plaguebearers, 2 Skull Cannons (<a href="https://listhammer.info/list/7a02ce4b30e96137d3">list</a>)</td></tr>
   </table>
+  </div>
 
   <h2>More X-1 finishes — Oct 15–20 window</h2>
+  <div class="table-scroll">
   <table>
     <tr><th>Player</th><th>Event</th><th>Record</th><th>Detachments</th></tr>
     <tr><td>Stefan Love</td><td>Malmö Wargaming Weekend X (176 players)</td><td>4-1</td><td>Plague Legion + Warptide</td></tr>
@@ -64,6 +508,7 @@
     <tr><td>Blair Macdonald</td><td>Beast Coast Gaming Fall Brawl 2026</td><td>4-1</td><td>Blood Legion + Cavalcade of Chaos</td></tr>
     <tr><td>Joseph Petramalo</td><td>VFW October GT</td><td>4-1</td><td>Blood Legion + Cavalcade of Chaos</td></tr>
   </table>
+  </div>
 
   <p class="foot">Watch the breakdowns on <a href="https://www.youtube.com/@FattyMatty40K">FattyMatty 40K</a> · Join the <a href="https://discord.gg/ye8cTTbxpe">Eternal Warriors Discord</a><br>
   FattyMatty 40K is an unofficial, fan-made channel and is not affiliated with Games Workshop. Warhammer 40,000 and all associated names are trademarks of Games Workshop Ltd.<br>
